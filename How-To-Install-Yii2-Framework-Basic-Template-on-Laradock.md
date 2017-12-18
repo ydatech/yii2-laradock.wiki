@@ -17,7 +17,7 @@ cp env-example .env
 10. Dont forget to create nginx server configuration for example : `yii2-laradock/nginx/sites/basic.conf`.
 11. See the sample conf from `yii2-laradock/nginx/sites/app.conf.example`, you can use this configuration and change the root and servername to: 
 ```
-    server_name basic.dev;
+    server_name basic.localhost;
     root /var/www/basic/web;
 ```
-12. Add basic.dev to you hosts file. it depends on your os (macOS is in `/etc/hosts`, windows is in `c:\windows\system32\drivers\etc\hosts`)
+12. Verify your installation by navigating http://basic.localhost on Google Chrome
